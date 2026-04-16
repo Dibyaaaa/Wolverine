@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>SparkMode — Professional Dating Experience</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="app-shell">
+      <aside class="sidebar">
+        <div class="brand-block">
+          <p class="eyebrow">SPARKMODE</p>
+          <h1>Meaningful dating, designed clearly.</h1>
+          <p class="muted">
+            A cleaner, trust-first dating UX focused on compatibility and better first conversations.
+          </p>
+        </div>
+
+        <div class="status-card">
+          <h2>Profile Strength</h2>
+          <p id="profileStatus">Complete 2 activities to unlock premium-quality matches.</p>
+          <div class="progress-track" aria-hidden="true">
+            <div id="progressFill" class="progress-fill" style="width: 20%"></div>
+          </div>
+        </div>
+
+        <button id="themeToggle" class="ghost-btn" aria-label="Toggle theme">
+          🌙 Toggle theme
+        </button>
+      </aside>
+
+      <main class="main-content">
+        <header class="topbar">
+          <div>
+            <h2>Welcome back, Alex</h2>
+            <p class="muted">Here’s your personalized matchmaking workspace.</p>
+          </div>
+        </header>
+
+        <section class="grid">
+          <article class="card" id="profileLab">
+            <div class="card-header">
+              <h3>Story Profile Lab</h3>
+              <span class="pill">Core</span>
+            </div>
+            <p class="muted">Describe your ideal weekend and we map relationship vibe indicators.</p>
+            <label for="storyInput">Weekend snapshot</label>
+            <textarea id="storyInput" rows="4" placeholder="I start with coffee, then an art exhibit, and sunset music with friends..."></textarea>
+            <button id="analyzeStory">Analyze Story</button>
+            <p class="output" id="storyResult" aria-live="polite"></p>
+          </article>
+
+          <article class="card" id="radar">
+            <div class="card-header">
+              <h3>Vibe Match Radar</h3>
+              <span class="pill">Insight</span>
+            </div>
+            <p class="muted">Get a visual read on compatibility across core relationship dimensions.</p>
+            <button id="runRadar">Generate Compatibility View</button>
+            <div class="bars" id="radarBars" aria-live="polite"></div>
+          </article>
+
+          <article class="card" id="dateQuest">
+            <div class="card-header">
+              <h3>Date Plan Assistant</h3>
+              <span class="pill">Planning</span>
+            </div>
+            <p class="muted">Generate thoughtful date ideas based on mood, budget, and weather.</p>
+
+            <div class="controls">
+              <div>
+                <label for="mood">Mood</label>
+                <select id="mood">
+                  <option value="cozy">Cozy</option>
+                  <option value="adventurous">Adventurous</option>
+                  <option value="creative">Creative</option>
+                </select>
+              </div>
+              <div>
+                <label for="budget">Budget</label>
+                <select id="budget">
+                  <option value="low">Low</option>
+                  <option value="mid">Mid</option>
+                  <option value="high">Premium</option>
+                </select>
+              </div>
+              <div>
+                <label for="weather">Weather</label>
+                <select id="weather">
+                  <option value="sunny">Sunny</option>
+                  <option value="rainy">Rainy</option>
+                  <option value="cold">Cold</option>
+                </select>
+              </div>
+            </div>
+
+            <button id="generateDate">Generate Date Plan</button>
+            <p class="output" id="dateResult" aria-live="polite"></p>
+          </article>
+
+          <article class="card" id="greenFlags">
+            <div class="card-header">
+              <h3>First Message Coach</h3>
+              <span class="pill">Safety</span>
+            </div>
+            <p class="muted">Check if your opener sounds warm, curious, and respectful.</p>
+            <label for="messageInput">Draft opener</label>
+            <textarea id="messageInput" rows="4" placeholder="Hey! You seem into jazz too. What's one artist you'd recommend I start with?"></textarea>
+            <button id="scoreMessage">Review Message</button>
+            <p class="output" id="messageResult" aria-live="polite"></p>
+          </article>
+        </section>
+      </main>
+    </div>
+
+    <script src="app.js"></script>
+  </body>
+</html>
