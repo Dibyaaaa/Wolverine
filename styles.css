@@ -1,0 +1,132 @@
+:root {
+  --bg: #0f1226;
+  --card: #1a1f3d;
+  --text: #eef1ff;
+  --muted: #b3b8d6;
+  --accent: #ff4d8d;
+  --accent2: #44d4ff;
+}
+
+:root.light {
+  --bg: #f4f6ff;
+  --card: #ffffff;
+  --text: #22243b;
+  --muted: #555a7a;
+  --accent: #d4005d;
+  --accent2: #007cb8;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Inter, system-ui, -apple-system, Segoe UI, Roboto, sans-serif;
+  background: radial-gradient(circle at top right, #1d2550, var(--bg));
+  color: var(--text);
+}
+
+:root.light body {
+  background: linear-gradient(180deg, #edf2ff 0%, #f7f9ff 100%);
+}
+
+.hero {
+  padding: 2rem 1.2rem;
+}
+
+nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+h1 {
+  margin: 0;
+  font-size: 1.6rem;
+}
+
+#themeToggle {
+  border: 0;
+  border-radius: 999px;
+  width: 2.3rem;
+  height: 2.3rem;
+  cursor: pointer;
+}
+
+.hero-copy {
+  max-width: 760px;
+  margin-top: 1rem;
+}
+
+main {
+  padding: 1rem 1.2rem 2rem;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 1rem;
+}
+
+.card {
+  background: color-mix(in oklab, var(--card) 93%, black);
+  border: 1px solid color-mix(in oklab, var(--accent2) 30%, transparent);
+  border-radius: 14px;
+  padding: 1rem;
+  box-shadow: 0 12px 28px rgba(0, 0, 0, 0.22);
+}
+
+:root.light .card {
+  background: var(--card);
+  box-shadow: 0 10px 20px rgba(0, 54, 109, 0.08);
+}
+
+h3 {
+  margin-top: 0;
+}
+
+textarea,
+select,
+button {
+  width: 100%;
+  margin-top: 0.6rem;
+  border-radius: 10px;
+  border: 1px solid color-mix(in oklab, var(--accent2) 28%, transparent);
+  padding: 0.65rem;
+  font: inherit;
+}
+
+button {
+  font-weight: 600;
+  color: white;
+  background: linear-gradient(120deg, var(--accent), var(--accent2));
+  cursor: pointer;
+}
+
+.row {
+  display: grid;
+  gap: 0.6rem;
+}
+
+.output {
+  margin-top: 0.8rem;
+  color: var(--muted);
+}
+
+.bars {
+  margin-top: 0.8rem;
+}
+
+.bar {
+  margin: 0.5rem 0;
+}
+
+.bar > div {
+  height: 10px;
+  border-radius: 999px;
+  background: linear-gradient(90deg, var(--accent), var(--accent2));
+}
+
+footer {
+  text-align: center;
+  padding: 1rem;
+  color: var(--muted);
+}
